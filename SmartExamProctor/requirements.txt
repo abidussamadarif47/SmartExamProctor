@@ -1,0 +1,6 @@
+opencv-python
+numpy
+mediapipe
+pandas
+Pillow
+ultralytics; python_version>="3.8"
